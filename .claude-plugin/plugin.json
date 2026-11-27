@@ -1,0 +1,9 @@
+{
+  "name": "token-status",
+  "version": "0.1.0",
+  "description": "Prints a timestamped token-usage line for every model request and writes a per-prompt / per-subagent JSON usage log at session end",
+  "author": {
+    "name": "Armand Li"
+  },
+  "types": "./types/index.d.ts"
+}

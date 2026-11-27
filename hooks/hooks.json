@@ -1,0 +1,4 @@
+{
+  "description": "token-status hooks module",
+  "modules": ["./register.js"]
+}
